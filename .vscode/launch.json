@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1) Ortam ve veri kontrolü",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["kontrol"],
+      "console": "integratedTerminal",
+      "justMyCode": false
+    },
+    {
+      "name": "2) Hızlı deneme (hepsi)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["hepsi", "--hizli", "--siki"],
+      "console": "integratedTerminal",
+      "justMyCode": false
+    },
+    {
+      "name": "3) Tam deney (hepsi)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["hepsi", "--n-jobs", "-1"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4) Yalnızca analiz ve rapor",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["analiz"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
